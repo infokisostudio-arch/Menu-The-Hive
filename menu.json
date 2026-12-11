@@ -1796,28 +1796,14 @@
         },
         {
           "nome": {
-            "it": "Merlot Ca’ del Doge",
+            "it": "Masi Costasera",
             "en": ""
           },
           "descrizione": {
             "it": "",
             "en": ""
           },
-          "prezzo": 14,
-          "allergeni": [],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
-            "it": "Sangiovese DOC",
-            "en": ""
-          },
-          "descrizione": {
-            "it": "",
-            "en": ""
-          },
-          "prezzo": 14,
+          "prezzo": 90,
           "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
@@ -1852,14 +1838,14 @@
         },
         {
           "nome": {
-            "it": "Cerasuolo d’Abruzzo DOP rosato bio",
+            "it": "Franciacorta brut",
             "en": ""
           },
           "descrizione": {
             "it": "",
             "en": ""
           },
-          "prezzo": 18,
+          "prezzo": 40,
           "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
@@ -1931,20 +1917,6 @@
         },
         {
           "nome": {
-            "it": "Matcha latte",
-            "en": ""
-          },
-          "descrizione": {
-            "it": "",
-            "en": ""
-          },
-          "prezzo": 4,
-          "allergeni": [],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
             "it": "Cioccolata calda",
             "en": "Hot chocolate"
           },
@@ -1987,34 +1959,6 @@
         },
         {
           "nome": {
-            "it": "Iced matcha latte",
-            "en": ""
-          },
-          "descrizione": {
-            "it": "",
-            "en": ""
-          },
-          "prezzo": 4.2,
-          "allergeni": [],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
-            "it": "Doppio",
-            "en": "Double espresso"
-          },
-          "descrizione": {
-            "it": "",
-            "en": ""
-          },
-          "prezzo": 2.6,
-          "allergeni": [],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
             "it": "Latte",
             "en": "Milk"
           },
@@ -2037,20 +1981,6 @@
             "en": ""
           },
           "prezzo": 1.3,
-          "allergeni": [],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
-            "it": "Cappuccino all’avena",
-            "en": "Oat cappuccino"
-          },
-          "descrizione": {
-            "it": "",
-            "en": ""
-          },
-          "prezzo": 1.8,
           "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
@@ -2308,7 +2238,7 @@
             "it": "Con gelato alla vaniglia e panna",
             "en": "With vanilla ice cream and cream"
           },
-          "prezzo": 2.8,
+          "prezzo": 2.5,
           "allergeni": [
             1,
             3,
@@ -2354,12 +2284,54 @@
         },
         {
           "nome": {
-            "it": "Fragole, limone & zucchero",
-            "en": "Strawberries, lemon & sugar"
+            "it": "Pancake + cioccolata calda (promo)",
+            "en": "Pancake + hot chocolate (promo)"
           },
           "descrizione": {
-            "it": "Soggetto a disponibilità",
-            "en": "Subject to availability"
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 7,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Cioccolata calda",
+            "en": "Hot chocolate"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 5,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Pancake classico sciroppo d’acero",
+            "en": "Classic pancake with maple syrup"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 5,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Pancake pistacchio",
+            "en": "Pistachio pancake"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
           },
           "prezzo": 6.5,
           "allergeni": [],
@@ -2368,30 +2340,14 @@
         },
         {
           "nome": {
-            "it": "Fragole & panna",
-            "en": "Strawberries & cream"
-          },
-          "descrizione": {
-            "it": "Soggetto a disponibilità",
-            "en": "Subject to availability"
-          },
-          "prezzo": 6.5,
-          "allergeni": [
-            7
-          ],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
-            "it": "Tortino cioccolato cuore caldo *",
-            "en": "Chocolate lava cake *"
+            "it": "Pancake Nutella",
+            "en": "Nutella pancake"
           },
           "descrizione": {
             "it": "",
             "en": ""
           },
-          "prezzo": 6.5,
+          "prezzo": 6,
           "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
@@ -2413,6 +2369,99 @@
             7,
             8
           ],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Tortino cioccolato cuore caldo *",
+            "en": "Chocolate lava cake *"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 6.5,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        }
+      ]
+    },
+    {
+      "sezione": "",
+      "nome": {
+        "it": "Fritti",
+        "en": "Fried snacks"
+      },
+      "prodotti": [
+        {
+          "nome": {
+            "it": "Supplì tris romano",
+            "en": "Roman supplì (3 pcs)"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 5,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Patatine fritte",
+            "en": "French fries"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 5,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Stick mozzarella",
+            "en": "Mozzarella sticks"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 6,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Anelli di cipolla",
+            "en": "Onion rings"
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 5,
+          "allergeni": [],
+          "disponibile": true,
+          "piattoDelGiorno": false
+        },
+        {
+          "nome": {
+            "it": "Camembert bites",
+            "en": ""
+          },
+          "descrizione": {
+            "it": "",
+            "en": ""
+          },
+          "prezzo": 6,
+          "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
         }

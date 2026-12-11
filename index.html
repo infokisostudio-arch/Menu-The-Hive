@@ -144,7 +144,7 @@ const byId={};S.forEach(s=>byId[s.id]=s);
 const LBL=['rosse','bianche','lab','soft'],day=[];
 J.categorie.forEach(c=>{const cn=T(c.nome).trim();if(!cn)return;JX.push([cn,E(c.nome)]);
 let id=c.sezione,s=id&&byId[id];
-if(!s){id='x'+KEY(cn);s=byId[id];if(!s){s={id:id,t:cn.toLowerCase(),n:cn,p:'',s:'',g:[]};byId[id]=s;S.push(s)}}
+if(!s){id='x'+KEY(cn);s=byId[id];if(!s){s={id:id,t:cn.toLowerCase(),n:cn,p:'',s:'',g:[]};byId[id]=s;const k=S.findIndex(q=>q.h);k<0?S.push(s):S.splice(k,0,s);if(E(c.nome))JX.push([cn.toLowerCase(),E(c.nome).toLowerCase()])}}
 (c.prodotti||[]).forEach(p=>{const n=T(p.nome).trim();if(!n)return;const d=T(p.descrizione).trim(),pr=Number(p.prezzo)||0,a=(p.allergeni||[]).join(','),x=p.disponibile===false;
 JX.push([n,E(p.nome)]);if(d)JX.push([d,E(p.descrizione)]);
 if(p.piattoDelGiorno&&!x)day.push([n,pr,d]);
