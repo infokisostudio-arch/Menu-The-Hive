@@ -1924,7 +1924,7 @@
             "it": "",
             "en": ""
           },
-          "prezzo": 4.5,
+          "prezzo": 5,
           "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
@@ -2292,20 +2292,6 @@
             "en": ""
           },
           "prezzo": 7,
-          "allergeni": [],
-          "disponibile": true,
-          "piattoDelGiorno": false
-        },
-        {
-          "nome": {
-            "it": "Cioccolata calda",
-            "en": "Hot chocolate"
-          },
-          "descrizione": {
-            "it": "",
-            "en": ""
-          },
-          "prezzo": 5,
           "allergeni": [],
           "disponibile": true,
           "piattoDelGiorno": false
